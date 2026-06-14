@@ -22,12 +22,12 @@ Siga os passos abaixo para clonar, instalar as dependências e rodar o projeto e
 ### 1. Clonar o Repositório e Entrar na Pasta
 
 ```bash
-git clone <url-do-seu-repositorio>
+git clone <https://github.com/MarcosBitenc/API-estoque-manutencao.git>
 
 ```
 
 ```bash
-cd API-RestFul
+cd API-estoque-manutencao
 
 ```
 
